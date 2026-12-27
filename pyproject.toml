@@ -7,7 +7,9 @@ authors = [
     { name = "Deepak Angadi", email = "deepak@deepakangadi.com" }
 ]
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "pre-commit>=4.7.0",
+]
 
 [project.scripts]
 leetcode-practice = "leetcode_practice:main"
